@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "494234915658",
+    "project_id": "wegotravelapp",
+    "storage_bucket": "wegotravelapp.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:494234915658:android:2f58b1857b97cf8ddf67b3",
+        "android_client_info": {
+          "package_name": "com.example.wegointprog"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "494234915658-8cj39kcp1hucvekru3sgcdrgk75i4mfq.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.wegointprog",
+            "certificate_hash": "eaf0b022395a48ead42f8e6830cb7749085c94c4"
+          }
+        },
+        {
+          "client_id": "494234915658-28rtamn10a78p4gglic2fi3dd5kk01co.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCJjRUd6k8D3fCQf097SCs-kArF1m05K5Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "494234915658-28rtamn10a78p4gglic2fi3dd5kk01co.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

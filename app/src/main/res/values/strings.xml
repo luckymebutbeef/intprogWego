@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Wego</string>
+    <string name="welcome_admin">Welcome, Admin</string>
+    <string name="booking_id">Booking ID:</string>
+    <string name="passenger">Passenger:</string>
+    <string name="date">Date:</string>
+    <string name="status">Status:</string>
+    <string name="default_web_client_id">YOUR_WEB_CLIENT_ID</string>
+</resources>

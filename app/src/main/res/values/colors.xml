@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="splash_bg">#0A2A25</color>
+    <color name="splash_subtitle">#CCE3DE</color>
+    <color name="gold">#FFD966</color>
+    <color name="login_bg">#F5F9F7</color>
+    <color name="primary_text">#1C4E44</color>
+    <color name="benefit_bg">#E8F3EF</color>
+    <color name="divider">#D0DCD6</color>
+    <color name="hint_text">#7F9A8E</color>
+    <color name="link_color">#E67E22</color>
+    <color name="white">#FFFFFF</color>
+</resources>
